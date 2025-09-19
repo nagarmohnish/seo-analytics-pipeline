@@ -14,3 +14,18 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+
+# Screaming Frog outputs
+data/sf-exports/*
+!data/sf-exports/.gitkeep
+
+# Generated commands
+data/sf-commands/*
+!data/sf-commands/.gitkeep
+
+# Screaming Frog license files
+*.licence
+
+# Large CSV files
+*.csv
+!sample-data.csv
