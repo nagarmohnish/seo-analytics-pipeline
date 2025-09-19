@@ -1,0 +1,16 @@
+.env
+*.env
+data/raw/*
+data/processed/*
+logs/*
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
